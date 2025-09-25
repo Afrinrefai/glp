@@ -1,0 +1,87 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #000123;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.signup_form {
+    display: flex;
+    gap: 6px;
+    color: white;
+    width: 300px;
+    flex-direction: column;
+    padding: 20px;
+    background-color: rgba(128, 128, 128, 0.514);
+    width: fit-content;
+    padding: 20px;
+    border-radius: 0px 0px 10px 10px;
+}
+
+.form_img {
+    width: 278px;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    margin-top: 2%;
+    width: 80%;
+    height: 80%;
+    background-image: url("asset/login_bg.png");
+    border-radius: 10px;
+    background-size: cover;
+    justify-content: center;
+    align-items: center;
+    padding: 12px;
+}
+
+img {
+    border-radius: 10px 10px 0px 0px;
+}
+
+.check {
+    display: flex;
+    align-items: center;
+}
+
+input:hover {
+    border: 2px dashed;
+    border-image: linear-gradient(to bottom, pink, blue, purple)1;
+}
+
+input:focus {
+    border: none;
+    border: 2px dashed;
+    color: white;
+    border-image: linear-gradient(to bottom, pink, blue, purple)1;
+}
+
+
+.btn_submit {
+    border: none;
+    border-radius: 5px;
+    background-color: blue;
+    color: white;
+    padding: 5px;
+}
+
+.btn_submit:active {
+    background-color: blue;
+    color: white;
+}
+
+button:hover {
+    border: 2px dashed;
+    border-image: linear-gradient(to bottom, pink, blue, purple)1;
+}
+
+input {
+    border-radius: 5px;
+    padding: 2px 2px 2px 5px;
+    height: 20px;
+    margin-bottom: 5px;
+    border: none;
+}

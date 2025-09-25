@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glitch Arena</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="asset/logo.png" type="image/x-icon">
+    <style>
+
+        @media (min-width:1101px) {
+            .intro {
+                height: fit-content;
+            }
+        }
+        @media (max-width:1100px) {
+
+            .intro {
+                height: fit-content;
+            }
+
+            .genre_card {
+                display: flex;
+                flex-wrap: wrap;
+                flex-direction: column;
+                align-items: center;
+                padding: 4px;
+                margin: 10px;
+                width: 60px;
+                font-size: 12px;
+            }
+            .genre_card img{
+                width: 40px;
+            }
+
+            .editors_pick {
+                display: grid;
+                grid-template-columns: 1fr 1fr 1fr;
+                grid-template-rows: auto;
+                row-gap: 30px;
+            }
+
+            .premium_perks {
+                display: grid;
+                grid-template-columns: 1fr 1fr 1fr;
+                grid-template-rows: auto;
+                row-gap: 30px;
+            }
+
+            .trending_cards {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                row-gap: 100px;
+            }
+
+            .casual_picks {
+                display: grid;
+                grid-template-columns: 1fr 1fr 1fr;
+                row-gap: 30px;
+            }
+
+            .todays_trend img{
+                width: 200px;
+            }
+
+            .todays_trend{
+                display: flex;
+                flex-wrap: wrap;
+                row-gap: 10px;
+                justify-content: space-around;
+            }
+
+            .banner{
+                width: 250px;
+            }
+
+            .about{
+                width: 85%;
+                align-items: center;
+            }
+
+            footer{
+                height: auto;
+            }
+
+        }
+
+         @media (max-width:750px) {
+
+            .sidebar{
+                display: flex;
+                flex-direction: row;
+                top:87px;
+                width: 100vw;
+                height: 40px;
+            }
+
+            .parental{
+                display: block;
+            }
+
+            .parental{
+                display: none;
+            }
+
+            .bg_appear{
+                width: 100%;
+                margin-left: 0;
+            }
+
+            main{
+                margin-left: 0;
+            }
+
+            .intro p{
+                display: none;
+            }
+
+            .genre{
+                gap: 5px;
+            }
+
+            .genre_card {
+                display: flex;
+                flex-wrap: wrap;
+                flex-direction: column;
+                padding: 4px;
+            }
+
+
+            .editors_pick {
+                display: grid;
+                grid-template-columns: 1fr 1fr ;
+                grid-template-rows: auto;
+                row-gap: 30px;
+                place-items: center;
+            }
+
+            .premium_perks {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                grid-template-rows: auto;
+                row-gap: 30px;
+                place-items: center;
+            }
+
+            .trending_cards {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                row-gap: 100px;
+            
+            }
+
+            .casual_picks {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                row-gap: 30px;
+                place-items: center;
+            }
+
+            .todays_trend img{
+                width: 200px;
+            }
+
+            .todays_trend{
+                display: flex;
+                flex-wrap: wrap;
+                row-gap: 10px;
+                place-items: center;
+                justify-content: space-around;
+            }
+
+            .footer_socials{
+                display: flex;
+                justify-content: center;
+                margin-right: 50px;
+            }
+
+            h3{
+                text-align: center;
+                margin-top: 40px;
+                margin-bottom: 20px;
+            }
+            
+            .banner{
+                display: none;
+            }
+
+            .about {
+                justify-content: center;
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+
+        <div class="left">
+            <img class="logo" src="asset/logo.png" alt="">
+            <pre>Glitch
+Arena</pre>
+        </div>
+        <div class="navigation">
+            <div class="search_bar">
+                <input class="search" type="text" placeholder="Search">
+                <img class="search_icon" src="asset/searchicon.png" alt="">
+            </div>
+            <button class="login">Log in</button>
+            <button class="signup"><a href="signup.html" style="text-decoration: none; color: white;"> Sign up</a></button>
+            <button class="parental">Parental mode</button>
+        </div>
+    </header>
+
+    <div class="">
+        <section class="sidebar">
+            <img title="Solo Player" class="sidebar_icons" src="asset/sb-1.png" alt="">
+            <img title="Multiplayer" class="sidebar_icons" src="asset/sb-2.png" alt="">
+            <img title="Kids Sensitive" class="sidebar_icons" src="asset/sb-3.png" alt="">
+            <img title="Favourite games" class="sidebar_icons" src="asset/heart.png" alt="">
+            <img title="Profile" class="sidebar_icons" src="asset/profile_avatar.png" alt="">
+            <img class="sidebar_icons" src="asset/logout.png" alt="">
+            <img class="parental_control" src="asset/parental_control.png" alt="">
+
+        </section>
+
+        <div class="bg_appear">
+            <img class="bg_img" src="asset/bg_section1.png" alt="">
+
+            <div class="intro">
+                <h1>Welcome to Glitch Arena</h1>
+                <p>Glitch Arena is a dynamic gaming hub designed for players who crave adventure, competition, and
+                    community. It blends retro vibes with futuristic neon visuals to create an immersive experience from
+                    the moment you arrive. Here, you can discover games across different categories, from action and
+                    adventure to puzzles and esports, while staying connected with friends and communities. With
+                    features like achievements, rewards, and leaderboards, Glitch Arena lets you level up your journey
+                    and unlock exclusive content. Its sleek design with a fixed sidebar and glowing interface makes
+                    navigation seamless, turning every click into a new level of your gaming experience.</p>
+                <div class="btn">
+                    <button id="b1">Explore games</button>
+                <button id="b2">Explore by Genre</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <h2 style="text-align: center; font-weight: 600;">Discover Premium Cloud Gaming Titles</h2>
+        <h3>Explore By Genre</h3>
+        <div class="genre">
+            <div class="genre_card">
+                <h4>Action</h4>
+                <img src="asset/action.png" alt="">
+            </div>
+            <div class="genre_card">
+                <h4>Adventure</h4>
+                <img src="asset/adventure.png" alt="">
+            </div>
+
+            <div class="genre_card">
+                <h4>Racing</h4>
+                <img src="asset/racing.png" alt="">
+            </div>
+
+            <div class="genre_card">
+                <h4>Sports</h4>
+                <img src="asset/sports.png" alt="">
+            </div>
+
+            <div class="genre_card">
+                <h4>Casual</h4>
+                <img src="asset/casual.png" alt="">
+            </div>
+
+            <div class="genre_card">
+                <h4>Arcade</h4>
+                <img src="asset/Arcade1.png" alt="">
+            </div>
+        </div>
+
+        <h3 id="Editors_pick">Editor's Pick</h3>
+        <div class="editors_pick">
+            <div class="editors_pic_card">
+                <img src="asset/ep1.webp" alt="">
+            </div>
+            <div class="editors_pic_card">
+                <img src="asset/ep2.webp" alt="">
+            </div>
+            <div class="editors_pic_card">
+                <img src="asset/ep3.webp" alt="">
+            </div>
+            <div class="editors_pic_card">
+                <img src="asset/ep4.webp" alt="">
+            </div>
+            <div class="editors_pic_card">
+                <img src="asset/ep5.webp" alt="">
+            </div>
+            <div class="editors_pic_card">
+                <img src="asset/ep6.webp" alt="">
+            </div>
+            <div class="editors_pic_card">
+                <img src="asset/ep7.webp" alt="">
+            </div>
+            <div class="editors_pic_card">
+                <img src="asset/ep9.webp" alt="">
+            </div>
+            <div class="editors_pic_card">
+                <img src="asset/ep10.webp" alt="">
+            </div>
+            <div class="editors_pic_card">
+                <img src="asset/ep11.webp" alt="">
+            </div>
+
+        </div>
+
+
+        <h3>Premium Perk's</h3>
+        <div class="premium_perks">
+            <div class="premium_perks_card">
+                <img src="asset/pp1.webp" alt="">
+            </div>
+            <div class="premium_perks_card">
+                <img src="asset/pp2.webp" alt="">
+            </div>
+            <div class="premium_perks_card">
+                <img src="asset/pp3.webp" alt="">
+            </div>
+            <div class="premium_perks_card">
+                <img src="asset/pp4.webp" alt="">
+            </div>
+            <div class="premium_perks_card">
+                <img src="asset/pp5.webp" alt="">
+            </div>
+            <div class="premium_perks_card">
+                <img src="asset/pp6.webp" alt="">
+            </div>
+        </div>
+
+        <h3>Popular</h3>
+        <div class="trending_cards">
+            <div class="trending_card1">
+                <img class="number" src="asset/n1.svg" alt="">
+                <img id="t1" src="asset/t1.webp" alt="">
+            </div>
+            <div class="trending_card2">
+                <img class="number" src="asset/n2.svg" alt="">
+                <img id="t2" src="asset/t2.webp" alt="">
+            </div>
+            <div class="trending_card3">
+                <img class="number" src="asset/n3.svg" alt="">
+                <img id="t3" src="asset/t3.webp" alt="">
+            </div>
+            <div class="trending_card4">
+                <img class="number" src="asset/n4.svg" alt="">
+                <img id="t4" src="asset/t4.webp" alt="">
+            </div>
+        </div>
+
+        <h3>Today's Top Charts</h3>
+        <div class="todays_trend">
+            <div class="todays_trend_card1 ttc">
+                <img class="ttc1 ttc_elem" src="asset/ttc1.webp" alt="">
+            </div>
+            <div class="todays_trend_card2 ttc">
+                <img class="ttc2 ttc_elem" src="asset/ttc2.webp" alt="">
+            </div>
+            <div class="todays_trend_card3 ttc">
+                <img class="ttc3 ttc_elem" src="asset/ttc3.webp" alt="">
+            </div>
+            <div class="todays_trend_card4 ttc">
+                <img class="ttc4 ttc_elem" src="asset/ttc4.webp" alt="">
+            </div>
+            <div class="todays_trend_card5 ttc">
+                <img class="ttc5 ttc_elem" src="asset/ttc5.webp" alt="">
+            </div>
+            <div class="todays_trend_card6 ttc">
+                <img class="ttc6 ttc_elem" src="asset/ttc6.webp" alt="">
+            </div>
+        </div>
+
+        <h3>Casual Picks</h3>
+        <div class="casual_picks">
+            <div class="casual_picks_card">
+                <img src="asset/c1.webp" alt="">
+            </div>
+            <div class="casual_picks_card">
+                <img src="asset/c2.webp" alt="">
+            </div>
+            <div class="casual_picks_card">
+                <img src="asset/c3.webp" alt="">
+            </div>
+            <div class="casual_picks_card">
+                <img src="asset/c4.webp" alt="">
+            </div>
+            <div class="casual_picks_card">
+                <img src="asset/c5.webp" alt="">
+            </div>
+            <div class="casual_picks_card">
+                <img src="asset/c6.webp" alt="">
+            </div>
+        </div>
+
+        <div class="about">
+            <div>
+            <p>Gaming Made Easy</p>
+            <ul>
+                <li>Ever-growing catalogue of premium games</li>
+                <li>Quick access to premium games</li>
+                <li>No downloads required</li>
+                <li>Enjoy the games on various screen size.</li>
+                <li>Best experienced on Jio Network</li>
+            </ul>
+            </div>
+            <div>
+                <img class="banner" src="asset/screen_banner.PNG" alt="Banner Image">
+            </div>
+            
+        
+        </div>
+
+
+        <footer>
+
+            <div class="footer_container">
+                <h2>Glitch Arena</h2>
+                <p>Level Up Your Gaming World</p>
+            </div>
+            <div class="footer_socials">
+                <h3>Follow Us</h3>
+
+                <a href="#">Facebook </a>
+                <a href="#">YouTube </a>
+                <a href="#">Instagram</a>
+                <p class="copyright">© 2025 Glitch Arena. All Rights Reserved.</p>
+
+            </div>
+        </footer>
+
+
+    </main>
+
+
+</body>
+
+</html>
